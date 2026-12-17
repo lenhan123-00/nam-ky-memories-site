@@ -1,0 +1,23 @@
+{
+ "name": "Nam Kỳ Memories",
+ "short_name": "Nam Kỳ",
+ "description": "Bản đồ ký ức Nam Kỳ thế kỷ 20",
+ "start_url": ".",
+ "scope": ".",
+ "display": "standalone",
+ "background_color": "#FCF9F0",
+ "theme_color": "#0A2344",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
